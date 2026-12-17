@@ -1,0 +1,16 @@
+{
+  "name": "cordova-plugin-save-password",
+  "version": "1.0.0",
+  "description": "Offer to save a login to the device's password manager after the app signs someone in.",
+  "cordova": {
+    "id": "cordova-plugin-save-password",
+    "platforms": [
+      "ios"
+    ]
+  },
+  "keywords": [
+    "ecosystem:cordova",
+    "cordova-ios"
+  ],
+  "license": "MIT"
+}

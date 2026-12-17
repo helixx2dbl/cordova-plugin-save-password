@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<plugin id="cordova-plugin-save-password" version="1.0.0" xmlns="http://apache.org/cordova/ns/plugins/1.0" xmlns:android="http://schemas.android.com/apk/res/android">
+    <name>SavePassword</name>
+    <description>Offer to save a login to the device's password manager after the app signs someone in.</description>
+    <license>MIT</license>
+
+    <js-module name="SavePassword" src="www/savepassword.js">
+        <clobbers target="SavePassword" />
+    </js-module>
+
+    <platform name="ios">
+        <config-file target="config.xml" parent="/*">
+            <feature name="SavePassword">
+                <param name="ios-package" value="SavePassword" />
+            </feature>
+        </config-file>
+        <source-file src="src/ios/SavePassword.swift" />
+        <framework src="Security.framework" />
+    </platform>
+</plugin>
